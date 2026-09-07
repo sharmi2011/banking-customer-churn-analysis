@@ -62,6 +62,13 @@ The Power BI dashboard shows:
 
 ![Banking Customer Churn Dashboard](Dashboard.png)
 
+## Recommendations
+
+- Focus on inactive customers, especially those aged 51–60.
+- Investigate the high churn rate among customers in Germany.
+- Understand why customers with 3 products have a high churn rate.
+- Improve customer engagement and retention strategies for high-risk customer groups.
+
 ## Project Files
 
 * `Bank_Customer_Churn_Analysis.ipynb` — Python analysis
