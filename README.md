@@ -50,7 +50,7 @@ The Power BI dashboard tracks:
 - Churn by active status and number of products
 - Combined age and activity status breakdown
 
-![Banking Customer Churn Dashboard](Dashboard.png)
+![Banking Customer Churn Dashboard](Bank_Dashboard.png)
 
 ## Business Recommendations
 
