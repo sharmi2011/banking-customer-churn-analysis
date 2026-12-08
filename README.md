@@ -2,81 +2,70 @@
 
 ## About the Project
 
-This project analyzes customer churn in a banking dataset.
-
-The goal is to understand **which types of customers are more likely to leave the bank** and identify areas where the bank can improve customer retention.
+This project looks at customer data from a bank to understand **which customers are more likely to leave the bank** (customer churn) and how the bank can keep more customers.
 
 ## Dataset
 
-The dataset contains **10,000 customer records** with information such as:
+The dataset contains **10,000 customer records** with details such as:
 
-* Age
-* Gender
-* Geography
-* Credit Score
-* Balance
-* Number of Products
-* Active Member Status
-* Churn Status
+- Age
+- Gender
+- Country (Geography)
+- Credit Score
+- Account Balance
+- Number of Products
+- Active Member Status
+- Churn Status (Left or Stayed)
 
 ## Tools Used
 
-* Python
-* Pandas
-* SQL / MySQL
-* Power BI
-* DAX
+- Python
+- MySQL
+- Power BI
+- DAX
 
 ## What I Did
 
-* Cleaned and checked the customer data using Python.
-* Removed duplicate customer records.
-* Used SQL to analyze customer churn.
-* Compared churn across different customer groups.
-* Created a Power BI dashboard to show the results.
+- Checked and cleaned the customer data using Python.
+- Removed duplicate customer records.
+- Used MySQL to query and compare churn across different customer groups.
+- Built an interactive Power BI dashboard to show the key findings.
 
 ## Key Findings
 
-* Total customers: **10,000**
-* Churned customers: **2,038**
-* Overall churn rate: **20.38%**
-* Germany had a higher churn rate than France and Spain.
-* Inactive customers had a higher churn rate than active customers.
-* Customers aged **51–60** had a high churn rate.
-* Inactive customers aged **51–60** had the highest observed churn rate, around **85.7%**.
-* Customers with **3 products** also showed a high churn rate.
+- **Total Customers:** 10,000
+- **Churned Customers:** 2,038
+- **Overall Churn Rate:** 20.38%
+- **Location:** Germany had a higher churn rate than France and Spain.
+- **Activity Status:** Inactive members left the bank more often than active members.
+- **Age Group:** Customers aged **51–60** had a high churn rate, with inactive customers in this age group reaching around **85.7%**.
+- **Product Count:** Customers holding **3 products** also showed a high churn rate.
 
 ## Dashboard
 
-The Power BI dashboard shows:
+The Power BI dashboard tracks:
 
-* Total customers
-* Churned customers
-* Overall churn rate
-* Churn by geography
-* Churn by age
-* Churn by gender
-* Churn by activity status
-* Churn by number of products
-* Age and activity analysis
+- Total customers, churned customers, and overall churn rate
+- Churn by country, age group, and gender
+- Churn by active status and number of products
+- Combined age and activity status breakdown
 
 ![Banking Customer Churn Dashboard](Dashboard.png)
 
-## Recommendations
+## Business Recommendations
 
-- Focus on inactive customers, especially those aged 51–60.
-- Investigate the high churn rate among customers in Germany.
-- Understand why customers with 3 products have a high churn rate.
-- Improve customer engagement and retention strategies for high-risk customer groups.
+- Reach out to inactive customers early, especially those aged 51–60, to improve engagement.
+- Review customer feedback in Germany to understand why more customers are leaving there.
+- Check the experience for customers with 3 products to reduce churn in that group.
 
 ## Project Files
 
-* `Bank_Customer_Churn_Analysis.ipynb` — Python analysis
-* `Bank_customer_churn.sql` — SQL queries
-* `Banking customer churn analysis.pbix` — Power BI dashboard
-* `Dashboard.png` — Dashboard image
-* `dataset_raw.csv` — Dataset
+- `Bank_Customer_Churn_Analysis.ipynb` — Python data cleaning and exploration
+- `Bank_customer_churn.sql` — MySQL queries
+- `Banking customer churn analysis.pbix` — Power BI dashboard file
+- `Dashboard.png` — Dashboard screenshot
+- `dataset_raw.csv` — Raw dataset
 
-## Conclusion
+## Summary
 
-This project helped me understand customer churn using **Python, SQL, and Power BI** and identify customer groups that may need more attention for customer retention.
+This project used **Python, MySQL, and Power BI** to find clear patterns in banking customer churn and highlight which customer groups need better retention efforts.
